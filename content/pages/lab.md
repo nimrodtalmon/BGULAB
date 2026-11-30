@@ -136,6 +136,11 @@ Before each meeting, everyone (Nimrod too): update your project on
 1. Inbar Gerera presents.
 2. Nimrod: grant proposals: BSF with Lirong Xia submitted; ISF–FWF with
    Martin Lackner soon.
+3. Gefen Ben Shoshan: a baseline tennis matching model (pairs, one
+   preference: playing time); individual vs. collective optimization
+   (greedy matching, social welfare, stability); distributed matching
+   protocols, including a tree-based one that cuts communication from
+   O(N²) to O(N log N) with no loss in matching quality.
 
 ### Past meetings
 
