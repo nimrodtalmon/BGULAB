@@ -141,6 +141,7 @@ Before each meeting, everyone (Nimrod too): update your project on
    (greedy matching, social welfare, stability); distributed matching
    protocols, including a tree-based one that cuts communication from
    O(N²) to O(N log N) with no loss in matching quality.
+4. Nir Soffer defends his MSc thesis.
 
 ### Past meetings
 
