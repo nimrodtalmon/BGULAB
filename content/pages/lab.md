@@ -124,26 +124,22 @@ Possible additions to this site. Send yours with Govern.
 
 ### Upcoming
 
-Nothing scheduled yet.
+- **Monday, December 14:** Inbar Gerera presents.
 
 ### Next meeting
 
 Before each meeting, everyone (Nimrod too): update your project on
 [Research](/) and send your agenda item with Govern.
 
-**Monday, November 30.** Agenda:
-
-1. Inbar Gerera presents.
-2. Nimrod: grant proposals: BSF with Lirong Xia submitted; ISF–FWF with
-   Martin Lackner soon.
-3. Gefen Ben Shoshan: a baseline tennis matching model (pairs, one
-   preference: playing time); individual vs. collective optimization
-   (greedy matching, social welfare, stability); distributed matching
-   protocols, including a tree-based one that cuts communication from
-   O(N²) to O(N log N) with no loss in matching quality.
-4. Nir Soffer defends his MSc thesis.
+**Monday, December 7.** Agenda: nothing yet.
 
 ### Past meetings
+
+- **Monday, November 30:** Nimrod on grant proposals (BSF with Lirong Xia
+  submitted; ISF–FWF with Martin Lackner soon); Gefen Ben Shoshan on a
+  tennis matching model and distributed matching protocols (O(N²) to
+  O(N log N)); Nir Soffer defended his MSc thesis. Inbar Gerera's talk
+  moved to December 14.
 
 - **Monday, November 23:** Berihu Michiale Haileselassie presented; Joel
   van der Boom on the AAMAS reviews and LD+S next steps (synthetic data on
