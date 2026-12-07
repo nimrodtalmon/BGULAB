@@ -28,6 +28,9 @@ security](https://cris.iucc.ac.il/en/publications/enhancing-food-security-with-b
 
 ## News
 
+- We now have our own LLM: [Qwen3.6
+  35B-A3B](https://talmonlab.bgu.ac.il/llm/), running on the lab's server
+  at BGU.
 - [*Safe Voting: Resilience to Abstention and
   Sybils*](https://arxiv.org/abs/2001.05271) is published in *Review of
   Economic Design* (Springer Nature).
