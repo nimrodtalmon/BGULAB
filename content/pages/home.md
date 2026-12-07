@@ -28,6 +28,9 @@ security](https://cris.iucc.ac.il/en/publications/enhancing-food-security-with-b
 
 ## News
 
+- [*Safe Voting: Resilience to Abstention and
+  Sybils*](https://arxiv.org/abs/2001.05271) is published in *Review of
+  Economic Design* (Springer Nature).
 - [*Query-Based Committee Selection*](https://arxiv.org/abs/2603.29729) is
   accepted at *SN Computer Science* (Springer Nature).
 - Nimrod and Ehud Shapiro presented *Constitutional Governance in Metric
