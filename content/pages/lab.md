@@ -138,6 +138,16 @@ Before each meeting, everyone (Nimrod too): update your project on
   improves LD, and a good choice of *b*); the BSc project (the students
   want to change the topic; Joel's backup idea: predicting Cardano Catalyst
   proposal funding with an LLM, like the Stanford AI paper reviewer).
+- **Nimrod:** PERYCLES ideas to discuss.
+    - *Why delegate?* People delegate for competence, similarity, or
+      popularity; the mix depends on context, e.g., objective vs.
+      subjective decisions.
+    - *Less sharing in big groups.* Deliberation has its own voter's
+      paradox, and gaming norms add to it, so large groups share fewer
+      arguments. Small sampled groups may do better.
+    - *Topic-based delegation.* If delegation follows popularity, the same
+      people win every topic, so finer topics may not help.
+    - A chapter for the PERYCLES book (one of the project's deliverables).
 
 ### Past meetings
 
