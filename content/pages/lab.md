@@ -1,12 +1,66 @@
 ---
 title: Lab
 visibility: lab
-boxed: [Onboarding, Mantras]
-open: [Lab meetings, Next meeting]
+boxed: [Next meeting, Onboarding, Mantras]
+open: [Next meeting]
 ---
 # Lab
 
-For lab members: how to start, what we keep in mind, and the lab meetings.
+For lab members: the next meeting first; below it, past and upcoming
+meetings, how to start, and what we keep in mind.
+
+## Next meeting
+
+Before each meeting, everyone (Nimrod too): update your project on
+[Research](/) and send your agenda item with Govern.
+
+**Monday, December 7.** Agenda:
+
+- **Joel van der Boom:** the commitment paper (generalizing the specific
+  formula into a family of formulas); LD+S (accuracy simulations: when +S
+  improves LD, and a good choice of *b*); the BSc project (the students
+  want to change the topic; Joel's backup idea: predicting Cardano Catalyst
+  proposal funding with an LLM, like the Stanford AI paper reviewer).
+- **Nimrod:** PERYCLES ideas to discuss.
+    - *Why delegate?* People delegate for competence, similarity, or
+      popularity; the mix depends on context, e.g., objective vs.
+      subjective decisions.
+    - *Less sharing in big groups.* Deliberation has its own voter's
+      paradox, and gaming norms add to it, so large groups share fewer
+      arguments. Small sampled groups may do better.
+    - *Topic-based delegation.* If delegation follows popularity, the same
+      people win every topic, so finer topics may not help.
+    - A chapter for the PERYCLES book (one of the project's deliverables).
+
+## Lab meetings
+
+### Upcoming
+
+- **Monday, December 14:** Inbar Gerera presents.
+
+### Past meetings
+
+- **Monday, November 30:** Nimrod on grant proposals (BSF with Lirong Xia
+  submitted; ISF–FWF with Martin Lackner soon); Gefen Ben Shoshan on a
+  tennis matching model and distributed matching protocols (O(N²) to
+  O(N log N)); Nir Soffer defended his MSc thesis. Inbar Gerera's talk
+  moved to December 14.
+
+- **Monday, November 23:** Berihu Michiale Haileselassie presented; Joel
+  van der Boom on the AAMAS reviews and LD+S next steps (synthetic data on
+  competence and voting weight).
+- **Monday, November 16:** Eyal Briman presented; updates from Gefen Ben
+  Shoshan (the AAAI paper revised per the reviews; modeling the new paper)
+  and Joel van der Boom (the commitment paper's redelegation sampling; LD+S
+  on DAO data).
+- **Monday, November 9:** Joel van der Boom's delegator–representative
+  commitment paper and next steps; a timer for lab meetings.
+- **Monday, November 2:** roundtable; this site, again; our calendar; GLP
+  (Grassroots Logic Programs).
+    - Since then, Inbar Gerera: organized and documented her research so
+      far; made simulations, graphs and terms consistent; listed open
+      questions for the next steps.
+- **Monday, October 19:** this site, and governing it; our calendar.
 
 ## Onboarding
 
@@ -119,56 +173,3 @@ Possible additions to this site. Send yours with Govern.
   which the site avoids, or a loop like the Govern rounds.
 - **Progress widget:** everyone's timelines, maybe projects too; who helps
   whom; one place for recurring questions and lab knowledge.
-
-## Lab meetings
-
-### Upcoming
-
-- **Monday, December 14:** Inbar Gerera presents.
-
-### Next meeting
-
-Before each meeting, everyone (Nimrod too): update your project on
-[Research](/) and send your agenda item with Govern.
-
-**Monday, December 7.** Agenda:
-
-- **Joel van der Boom:** the commitment paper (generalizing the specific
-  formula into a family of formulas); LD+S (accuracy simulations: when +S
-  improves LD, and a good choice of *b*); the BSc project (the students
-  want to change the topic; Joel's backup idea: predicting Cardano Catalyst
-  proposal funding with an LLM, like the Stanford AI paper reviewer).
-- **Nimrod:** PERYCLES ideas to discuss.
-    - *Why delegate?* People delegate for competence, similarity, or
-      popularity; the mix depends on context, e.g., objective vs.
-      subjective decisions.
-    - *Less sharing in big groups.* Deliberation has its own voter's
-      paradox, and gaming norms add to it, so large groups share fewer
-      arguments. Small sampled groups may do better.
-    - *Topic-based delegation.* If delegation follows popularity, the same
-      people win every topic, so finer topics may not help.
-    - A chapter for the PERYCLES book (one of the project's deliverables).
-
-### Past meetings
-
-- **Monday, November 30:** Nimrod on grant proposals (BSF with Lirong Xia
-  submitted; ISF–FWF with Martin Lackner soon); Gefen Ben Shoshan on a
-  tennis matching model and distributed matching protocols (O(N²) to
-  O(N log N)); Nir Soffer defended his MSc thesis. Inbar Gerera's talk
-  moved to December 14.
-
-- **Monday, November 23:** Berihu Michiale Haileselassie presented; Joel
-  van der Boom on the AAMAS reviews and LD+S next steps (synthetic data on
-  competence and voting weight).
-- **Monday, November 16:** Eyal Briman presented; updates from Gefen Ben
-  Shoshan (the AAAI paper revised per the reviews; modeling the new paper)
-  and Joel van der Boom (the commitment paper's redelegation sampling; LD+S
-  on DAO data).
-- **Monday, November 9:** Joel van der Boom's delegator–representative
-  commitment paper and next steps; a timer for lab meetings.
-- **Monday, November 2:** roundtable; this site, again; our calendar; GLP
-  (Grassroots Logic Programs).
-    - Since then, Inbar Gerera: organized and documented her research so
-      far; made simulations, graphs and terms consistent; listed open
-      questions for the next steps.
-- **Monday, October 19:** this site, and governing it; our calendar.
