@@ -77,7 +77,9 @@ We study mechanisms for collective decisions among humans and AI agents
    (2017), and the key terms on [Research](/): the dotted words open a
    short explanation, each with a first paper to read.
 4. Make sure you are on the lab WhatsApp group (ask Nimrod).
-5. Say hi at the next lab meeting.
+5. Use our own LLM: [Qwen3.6 35B-A3B](https://talmonlab.bgu.ac.il/llm/), on
+   the lab's server at BGU.
+6. Say hi at the next lab meeting.
 
 And always: ask early, in the open.
 
