@@ -11,9 +11,6 @@ meetings, how to start, and what we keep in mind.
 
 ## Next meeting
 
-Before each meeting, everyone (Nimrod too): update your project on
-[Research](/) and send your agenda item with Govern.
-
 **Monday, December 7.** Agenda:
 
 - **Joel van der Boom:** the commitment paper (generalizing the specific
