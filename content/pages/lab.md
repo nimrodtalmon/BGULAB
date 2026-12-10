@@ -1,7 +1,7 @@
 ---
 title: Lab
 visibility: lab
-boxed: [Next meeting, Onboarding, Mantras]
+boxed: [Next meeting, Onboarding, Mantras, Ideas]
 open: [Next meeting]
 ---
 # Lab
