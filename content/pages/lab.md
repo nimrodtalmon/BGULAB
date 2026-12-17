@@ -11,31 +11,19 @@ meetings, how to start, and what we keep in mind.
 
 ## Next meeting
 
-**Monday, December 7.** Agenda:
-
-- **Joel van der Boom:** the commitment paper (generalizing the specific
-  formula into a family of formulas); LD+S (accuracy simulations: when +S
-  improves LD, and a good choice of *b*); the BSc project (the students
-  want to change the topic; Joel's backup idea: predicting Cardano Catalyst
-  proposal funding with an LLM, like the Stanford AI paper reviewer).
-- **Nimrod:** PERYCLES ideas to discuss.
-    - *Why delegate?* People delegate for competence, similarity, or
-      popularity; the mix depends on context, e.g., objective vs.
-      subjective decisions.
-    - *Less sharing in big groups.* Deliberation has its own voter's
-      paradox, and gaming norms add to it, so large groups share fewer
-      arguments. Small sampled groups may do better.
-    - *Topic-based delegation.* If delegation follows popularity, the same
-      people win every topic, so finer topics may not help.
-    - A chapter for the PERYCLES book (one of the project's deliverables).
+**Monday, December 21:** Gefen Ben Shoshan presents.
 
 ## Lab meetings
 
 ### Upcoming
 
-- **Monday, December 14:** Inbar Gerera presents.
+- **Monday, December 28:** Joel van der Boom presents.
 
 ### Past meetings
+
+- **Monday, December 14:** Inbar Gerera presented.
+- **Monday, December 7:** Joel van der Boom on the commitment paper, LD+S
+  and the BSc project; Nimrod on PERYCLES ideas.
 
 - **Monday, November 30:** Nimrod on grant proposals (BSF with Lirong Xia
   submitted; ISF–FWF with Martin Lackner soon); Gefen Ben Shoshan on a
