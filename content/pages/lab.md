@@ -12,7 +12,8 @@ meetings, how to start, and what we keep in mind.
 ## Next meeting
 
 **Monday, December 21:** Nimrod on token mechanisms for submissions
-("Who Gets to Submit?"). Gefen Ben Shoshan's talk is postponed.
+([slides](https://nimrodtalmon.github.io/zutot/slides/fair-submission-budgets/)).
+Gefen Ben Shoshan's talk is postponed.
 
 ## Lab meetings
 
