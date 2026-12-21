@@ -11,7 +11,8 @@ meetings, how to start, and what we keep in mind.
 
 ## Next meeting
 
-**Monday, December 21:** Gefen Ben Shoshan presents.
+**Monday, December 21:** Nimrod on token mechanisms for submissions
+("Who Gets to Submit?"). Gefen Ben Shoshan's talk is postponed.
 
 ## Lab meetings
 
