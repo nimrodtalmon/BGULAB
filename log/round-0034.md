@@ -1,0 +1,19 @@
+---
+round: 34
+date: 2026-12-21
+title: A change of speaker
+commits: [1d3e6e4f2a5640a0764fa5c28e73f210baa12fbe]
+---
+## Public
+
+Today's lab meeting has a new speaker.
+
+## Lab
+
+| # | name | request | decision | reason | commits |
+|---|------|---------|----------|--------|---------|
+| admin | Nimrod | Gefen is not coming today; Nimrod presents instead (token mechanisms for submissions) | applied: Next meeting Mon Dec 21 now Nimrod; Gefen's talk marked postponed | admin change: Nimrod in session | 1d3e6e4 |
+
+Wrong-pass submissions: none.
+
+Notes: no new date for Gefen's talk yet.
