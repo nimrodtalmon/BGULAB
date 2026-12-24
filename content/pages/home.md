@@ -28,6 +28,7 @@ security](https://cris.iucc.ac.il/en/publications/enhancing-food-security-with-b
 
 ## News
 
+- Our paper on metric-based voting is accepted at *AAMAS 2027*.
 - [*Safe Voting: Resilience to Abstention and
   Sybils*](https://arxiv.org/abs/2001.05271) is published in *Review of
   Economic Design* (Springer Nature).
